@@ -1,0 +1,12 @@
+{
+  "name": "作品分析",
+  "version": "1.0.0",
+  "description": "从用户提供的书籍文件生成结构化读书笔记，含章节摘要、核心洞见与金句摘录。",
+  "author": {
+    "name": "SoloEnt",
+    "email": "team@soloent.ai"
+  },
+  "category": "tools",
+  "tags": ["book", "reading", "notes", "summary", "novel"],
+  "minSoloentVersion": "1.0.0"
+}

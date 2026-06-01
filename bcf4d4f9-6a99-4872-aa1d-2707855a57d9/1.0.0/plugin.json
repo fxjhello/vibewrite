@@ -1,0 +1,12 @@
+{
+  "name": "去除AI味 - 精简描写",
+  "version": "1.0.0",
+  "description": "减少冗余修饰，提高信息传递效率和剧情推进速度。",
+  "author": {
+    "name": "SoloEnt",
+    "email": "team@soloent.ai"
+  },
+  "category": "writing",
+  "tags": ["writing", "style", "anti-ai", "concise", "chinese-fiction"],
+  "minSoloentVersion": "1.0.0"
+}

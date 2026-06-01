@@ -1,0 +1,12 @@
+{
+  "name": "角色设计",
+  "version": "1.0.0",
+  "description": "协助创建或更新详尽的角色设定文件，确保角色弧光与核心故事目标一致，并同步更新索引。",
+  "author": {
+    "name": "SoloEnt",
+    "email": "team@soloent.ai"
+  },
+  "category": "tools",
+  "tags": ["writing","character","design","workflow","soloent"],
+  "minSoloentVersion": "1.0.0"
+}

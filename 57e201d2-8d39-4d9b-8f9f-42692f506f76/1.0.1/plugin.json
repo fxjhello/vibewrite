@@ -1,0 +1,20 @@
+{
+  "name": "武行长篇小说全流程",
+  "version": "1.0.1",
+  "description": "武行长篇网文创作全流程技能包：项目初始化、样板书拆解、创意与设定、大纲、正文与审查质检，可按阶段单独加载。",
+  "author": {
+    "name": "Wuhang",
+    "email": "责编武行"
+  },
+  "category": "long story",
+  "tags": [
+    "longform",
+    "outline",
+    "writing",
+    "character",
+    "setting",
+    "review",
+    "wuhang"
+  ],
+  "minSoloentVersion": "0.3.0"
+}

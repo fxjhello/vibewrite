@@ -1,0 +1,12 @@
+{
+  "name": "风格规则 - 仙侠",
+  "version": "1.0.0",
+  "description": "展现东方哲学意境，保持修仙体系严谨，符合古典语境的仙侠风格写作约束。",
+  "author": {
+    "name": "SoloEnt",
+    "email": "team@soloent.ai"
+  },
+  "category": "tools",
+  "tags": ["writing","xianxia","cultivation","style","chinese-fiction"],
+  "minSoloentVersion": "1.0.0"
+}

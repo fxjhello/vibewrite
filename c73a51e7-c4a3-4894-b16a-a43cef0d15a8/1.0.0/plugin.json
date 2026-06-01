@@ -1,0 +1,12 @@
+{
+  "name": "去除AI味 - 武行完整版",
+  "version": "1.0.0",
+  "description": "消除AI生成的套路化语言和线性逻辑，注入人性化的不确定性与独特的作者风格（武行授权版）。",
+  "author": {
+    "name": "SoloEnt",
+    "email": "team@soloent.ai"
+  },
+  "category": "tools",
+  "tags": ["writing","style","anti-ai","chinese-fiction","prose"],
+  "minSoloentVersion": "1.0.0"
+}

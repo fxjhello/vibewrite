@@ -1,0 +1,12 @@
+{
+  "name": "风格规则 - 脑洞",
+  "version": "1.0.0",
+  "description": "建立新奇设定，通过严密逻辑推演增强真实感的脑洞文写作约束。",
+  "author": {
+    "name": "SoloEnt",
+    "email": "team@soloent.ai"
+  },
+  "category": "tools",
+  "tags": ["writing","creative","worldbuilding","style","chinese-fiction"],
+  "minSoloentVersion": "1.0.0"
+}

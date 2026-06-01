@@ -1,0 +1,12 @@
+{
+  "name": "冲突设计",
+  "version": "1.0.0",
+  "description": "使用「压力四象限」框架为小说剧情设计、分析和升级冲突，让每场冲突带来实质性变化与角色成长。",
+  "author": {
+    "name": "SoloEnt",
+    "email": "team@soloent.ai"
+  },
+  "category": "tools",
+  "tags": ["conflict", "novel-writing", "plot", "storytelling", "character"],
+  "minSoloentVersion": "1.0.0"
+}

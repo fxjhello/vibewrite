@@ -1,0 +1,12 @@
+{
+  "name": "黄金三章审核",
+  "version": "1.0.0",
+  "description": "以资深网文责编视角，按黄金三章写作标准对网络小说开篇进行 10 维度 10 分制严格评分，并给出可操作的修改意见。",
+  "author": {
+    "name": "SoloEnt",
+    "email": "team@soloent.ai"
+  },
+  "category": "tools",
+  "tags": ["novel-review", "opening-chapters", "scoring", "chinese-fiction", "editing"],
+  "minSoloentVersion": "1.0.0"
+}

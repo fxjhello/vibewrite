@@ -1,0 +1,19 @@
+{
+  "name": "AI 责编 · 起点过签版 2.0",
+  "version": "2.1.3",
+  "description": "模拟资深起点男频主编审稿，对大纲和正文开篇进行多维打分与诊断，输出详细报告。",
+  "author": {
+    "name": "Wuhang",
+    "email": "1245675230@qq.com"
+  },
+  "category": "review",
+  "tags": [
+    "novel-review",
+    "web-fiction",
+    "qidian",
+    "editor",
+    "manuscript",
+    "scoring"
+  ],
+  "minSoloentVersion": "0.3.0"
+}

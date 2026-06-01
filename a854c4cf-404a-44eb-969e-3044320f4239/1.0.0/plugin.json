@@ -1,0 +1,12 @@
+{
+  "name": "章节审查",
+  "version": "1.0.0",
+  "description": "对已撰写的章节进行全面质量审查，确保符合大纲、人设、风格指南，并排查AI生成痕迹。",
+  "author": {
+    "name": "SoloEnt",
+    "email": "team@soloent.ai"
+  },
+  "category": "tools",
+  "tags": ["writing","review","quality","workflow","chinese-fiction"],
+  "minSoloentVersion": "1.0.0"
+}

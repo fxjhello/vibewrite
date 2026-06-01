@@ -1,0 +1,12 @@
+{
+  "name": "正文润色",
+  "version": "1.0.0",
+  "description": "对初稿进行审阅和修改，结合去AI味规则使文章更自然，消除机器感和套路化表达。",
+  "author": {
+    "name": "SoloEnt",
+    "email": "team@soloent.ai"
+  },
+  "category": "tools",
+  "tags": ["writing","polishing","anti-ai","workflow","chinese-fiction"],
+  "minSoloentVersion": "1.0.0"
+}

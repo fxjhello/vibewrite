@@ -1,0 +1,12 @@
+{
+  "name": "风格规则 - 网文基础",
+  "version": "1.0.0",
+  "description": "建立网文通用叙事语感，强调画面感、口语化与留白，拒绝传统文学冗长抒情。",
+  "author": {
+    "name": "SoloEnt",
+    "email": "team@soloent.ai"
+  },
+  "category": "tools",
+  "tags": ["writing","webnovel","style","base","chinese-fiction"],
+  "minSoloentVersion": "1.0.0"
+}

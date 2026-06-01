@@ -1,0 +1,19 @@
+{
+  "name": "武行·样板书拆解2.0内测版",
+  "version": "2.0.4",
+  "description": "样板书拆解技能：梗概、文风、套路、全书框架与微观节奏，产出 1-边界/ 下可复用创作资产；支持脚本批量梗概（可选 API）。",
+  "author": {
+    "name": "Wuhang",
+    "email": "124565789@qq.com"
+  },
+  "category": "tools",
+  "tags": [
+    "sample-book",
+    "teardown",
+    "writing-style",
+    "pacing",
+    "boundary",
+    "wuhang"
+  ],
+  "minSoloentVersion": "0.3.0"
+}

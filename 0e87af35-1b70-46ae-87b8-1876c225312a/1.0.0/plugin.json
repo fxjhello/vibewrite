@@ -1,0 +1,12 @@
+{
+  "name": "主角设计",
+  "version": "1.0.0",
+  "description": "用工程学思维（欲望、难点、成就三要素）创建和完善小说主角，自动生成角色文档并与 SOLOENT.md 实体库建立指针联动。",
+  "author": {
+    "name": "SoloEnt",
+    "email": "team@soloent.ai"
+  },
+  "category": "tools",
+  "tags": ["character", "protagonist", "novel-writing", "design", "arc"],
+  "minSoloentVersion": "1.0.0"
+}

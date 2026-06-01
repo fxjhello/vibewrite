@@ -1,0 +1,16 @@
+{
+  "name": "武行·大纲",
+  "version": "1.0.1",
+  "description": "大纲技能：全书总纲、卷纲、章纲与动态修订，将设定落地为可执行施工图，产出 3-大纲/。",
+  "author": {
+    "name": "Wuhang",
+    "email": "责编武行"
+  },
+  "category": "tools",
+  "tags": [
+    "outline",
+    "plot",
+    "wuhang"
+  ],
+  "minSoloentVersion": "0.3.0"
+}

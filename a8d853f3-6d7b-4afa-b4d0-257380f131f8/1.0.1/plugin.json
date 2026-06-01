@@ -1,0 +1,16 @@
+{
+  "name": "武行·正文",
+  "version": "1.0.1",
+  "description": "正文技能：按章纲分场景写作、完稿校准、角色状态与伏笔回写；附带宪法与 memory 模板初始化。",
+  "author": {
+    "name": "Wuhang",
+    "email": "责编武行"
+  },
+  "category": "tools",
+  "tags": [
+    "writing",
+    "chapter",
+    "wuhang"
+  ],
+  "minSoloentVersion": "0.3.0"
+}

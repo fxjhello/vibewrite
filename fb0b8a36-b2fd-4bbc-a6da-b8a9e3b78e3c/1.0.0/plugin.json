@@ -1,0 +1,12 @@
+{
+  "name": "节奏控制",
+  "version": "1.0.0",
+  "description": "分析和调整小说章节或大纲的节奏，使用「起承转合」四幕结构与剧情块交替策略，防止读者疲劳。",
+  "author": {
+    "name": "SoloEnt",
+    "email": "team@soloent.ai"
+  },
+  "category": "tools",
+  "tags": ["pacing", "rhythm", "novel-writing", "plot", "structure"],
+  "minSoloentVersion": "1.0.0"
+}

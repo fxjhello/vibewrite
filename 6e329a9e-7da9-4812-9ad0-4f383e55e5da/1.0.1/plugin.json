@@ -1,0 +1,17 @@
+{
+  "name": "武行·书名与简介",
+  "version": "1.0.1",
+  "description": "书名与简介技能：基于设定、总纲与开局剧情提炼卖点，生成多组候选书名与简介；参考 docs/cankao.md 撰写指南。",
+  "author": {
+    "name": "Wuhang",
+    "email": "责编武行"
+  },
+  "category": "tools",
+  "tags": [
+    "title",
+    "blurb",
+    "intro",
+    "wuhang"
+  ],
+  "minSoloentVersion": "0.3.0"
+}

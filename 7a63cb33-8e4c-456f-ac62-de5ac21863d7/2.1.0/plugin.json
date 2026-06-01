@@ -1,0 +1,19 @@
+{
+  "name": "SoloEnt 新手引导",
+  "version": "2.1.0",
+  "description": "通过一个完整的写作流程，带新用户快速体验 SoloEnt 的核心写作流程，包含自动触发的入门 Skill 和可手动执行的引导 Workflow。",
+  "author": {
+    "name": "SoloEnt",
+    "email": "team@soloent.ai"
+  },
+  "category": "tools",
+  "tags": [
+    "onboarding",
+    "beginner",
+    "writing",
+    "workflow",
+    "skill",
+    "soloent"
+  ],
+  "minSoloentVersion": "0.3.0"
+}

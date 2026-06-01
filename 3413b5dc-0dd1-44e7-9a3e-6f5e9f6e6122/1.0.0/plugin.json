@@ -1,0 +1,12 @@
+{
+  "name": "去除AI味 - 基础约束",
+  "version": "1.0.0",
+  "description": "消除机器感、规整感和翻译腔，约束词汇句式、情感视角与角色对话，模拟真人写作习惯。",
+  "author": {
+    "name": "SoloEnt",
+    "email": "team@soloent.ai"
+  },
+  "category": "tools",
+  "tags": ["writing","style","anti-ai","chinese-fiction"],
+  "minSoloentVersion": "1.0.0"
+}

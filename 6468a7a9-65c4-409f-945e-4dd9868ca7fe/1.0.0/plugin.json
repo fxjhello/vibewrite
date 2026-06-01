@@ -1,0 +1,12 @@
+{
+  "name": "三层大纲设计",
+  "version": "1.0.0",
+  "description": "通过全书大纲、分卷大纲、章节大纲三层结构，帮助长篇连载作者构建完整推演链条，防止崩盘烂尾。",
+  "author": {
+    "name": "SoloEnt",
+    "email": "team@soloent.ai"
+  },
+  "category": "tools",
+  "tags": ["writing", "outline", "novel", "workflow", "chinese-fiction"],
+  "minSoloentVersion": "1.0.0"
+}

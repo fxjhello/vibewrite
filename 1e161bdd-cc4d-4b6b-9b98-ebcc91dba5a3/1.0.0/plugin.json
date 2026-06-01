@@ -1,0 +1,12 @@
+{
+  "name": "套路检索推荐",
+  "version": "1.0.0",
+  "description": "从本地套路素材库中检索并定制化改编适合当前小说的剧情套路，帮助作者突破卡文、设计情绪节点。",
+  "author": {
+    "name": "SoloEnt",
+    "email": "team@soloent.ai"
+  },
+  "category": "tools",
+  "tags": ["tropes", "novel-writing", "plot", "inspiration", "chinese-fiction"],
+  "minSoloentVersion": "1.0.0"
+}

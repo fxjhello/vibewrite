@@ -1,0 +1,16 @@
+{
+  "name": "武行·创意与设定",
+  "version": "1.0.1",
+  "description": "创意与设定技能：脑暴、新书设定案、金手指与角色细化；初始化预期模板并写入 2-设定/。",
+  "author": {
+    "name": "Wuhang",
+    "email": "责编武行"
+  },
+  "category": "tools",
+  "tags": [
+    "worldbuilding",
+    "ideation",
+    "wuhang"
+  ],
+  "minSoloentVersion": "0.3.0"
+}
